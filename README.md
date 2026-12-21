@@ -58,7 +58,7 @@ Or build and install from a clone:
 git clone https://github.com/visorcraft/MongrelDB-Ruby.git
 cd MongrelDB-Ruby
 gem build mongreldb.gemspec
-gem install ./mongreldb-0.70.3.gem
+gem install ./mongreldb-0.70.4.gem
 ```
 
 ## Examples
@@ -379,7 +379,7 @@ on `PATH`:
 ```sh
 mkdir -p bin
 curl -fsSL -o bin/mongreldb-server \
-  https://github.com/visorcraft/MongrelDB/releases/download/v0.70.3/mongreldb-server-linux-x64
+  https://github.com/visorcraft/MongrelDB/releases/download/v0.70.4/mongreldb-server-linux-x64
 chmod +x bin/mongreldb-server
 ```
 
